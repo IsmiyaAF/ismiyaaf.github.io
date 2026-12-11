@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fathima Ismiya | QA Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+    line-height: 1.7;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+.hero {
+    background: #171717;
+    color: white;
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: normal;
+    color: #ccc;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 25px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #ccc;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 9px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 14px;
+    color: #111;
+    font-weight: bold;
+}
+
+.tag {
+    display: inline-block;
+    background: #eee;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin: 5px 3px 0 0;
+}
+
+.status {
+    font-size: 12px;
+    color: #555;
+    font-weight: bold;
+}
+
+.education {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+}
+
+.contact {
+    background: #171717;
+    color: white;
+    text-align: center;
+}
+
+.contact a {
+    color: white;
+    margin: 10px;
+}
+
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Fathima Ismiya</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hi, I'm Fathima Ismiya</h1>
+    <h2>QA Tester | Software Quality Assurance</h2>
+
+    <p>
+        Computer Science and Technology undergraduate at
+        Uva Wellassa University, passionate about software
+        testing, API testing, and test automation.
+    </p>
+
+    <a class="btn" href="#projects">Explore My Projects</a>
+    <a class="btn" href="mailto:afathimaismiya@gmail.com">Contact Me</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <p>
+            I am a Computer Science and Technology undergraduate
+            interested in Software Quality Assurance and Software
+            Testing. I have experience through individual and
+            university projects involving manual testing, REST API
+            testing with Postman, and test automation using
+            Playwright and JavaScript.
+        </p>
+        <p>
+            I enjoy designing test cases, validating application
+            functionality, identifying defects, and improving
+            software quality. I am seeking an opportunity to grow
+            as a QA professional.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Software Testing</h3>
+            <span class="tag">Manual Testing</span>
+            <span class="tag">Functional Testing</span>
+            <span class="tag">Regression Testing</span>
+            <span class="tag">Smoke Testing</span>
+            <span class="tag">End-to-End Testing</span>
+        </div>
+
+        <div class="card">
+            <h3>API Testing</h3>
+            <span class="tag">Postman</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">HTTP Methods</span>
+            <span class="tag">Status Codes</span>
+            <span class="tag">Response Validation</span>
+        </div>
+
+        <div class="card">
+            <h3>Automation Testing</h3>
+            <span class="tag">Playwright</span>
+            <span class="tag">JavaScript</span>
+        </div>
+
+        <div class="card">
+            <h3>Programming & Database</h3>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">Java</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">PHP</span>
+            <span class="tag">SQL</span>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Platforms</h3>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">JSON Server</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Product Inventory API Testing</h3>
+            <p>
+                Developed Postman test collections for REST API
+                CRUD operations, product retrieval, and filtering.
+                Implemented JavaScript assertions with
+                16/16 passing tests across 13 requests.
+            </p>
+            <span class="tag">Postman</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">JSON Server</span>
+            <p><strong>Status:</strong> Completed</p>
+            <a href="https://github.com/IsmiyaAF/product-inventory-api-tests"
+               target="_blank">View GitHub Repository →</a>
+        </div>
+
+        <div class="card">
+            <h3>E-Commerce API Testing</h3>
+            <p>
+                Testing authentication, user profile retrieval,
+                and product API endpoints using Postman.
+                Working with bearer-token authentication and
+                environment variables.
+            </p>
+            <span class="tag">Postman</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">REST API</span>
+            <p class="status">In Progress</p>
+        </div>
+
+        <div class="card">
+            <h3>SauceDemo Checkout QA</h3>
+            <p>
+                Designing functional test cases for login,
+                shopping cart, and checkout workflows.
+                Preparing end-to-end testing workflows
+                using Playwright.
+            </p>
+            <span class="tag">Playwright</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">GitHub</span>
+            <p class="status">In Progress</p>
+        </div>
+
+        <div class="card">
+            <h3>Wedding Hall Booking System</h3>
+            <p>
+                University group project involving vendor
+                dashboard development for Decorators,
+                Videographers, and DJ Artists, including
+                booking management and review functionality.
+            </p>
+            <span class="tag">Next.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Express.js</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="education">
+        <h3>BSc (Hons) in Computer Science & Technology</h3>
+        <p>Uva Wellassa University of Sri Lanka</p>
+        <p>October 2023 – Present</p>
+        <p><strong>GPA: 3.47 / 4.00</strong></p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>I'm interested in QA internship opportunities.</p>
+
+    <p>
+        <a href="mailto:afathimaismiya@gmail.com">
+            Email
+        </a>
+        |
+        <a href="https://github.com/IsmiyaAF" target="_blank">
+            GitHub
+        </a>
+        |
+        <a href="https://www.linkedin.com/in/afathimaismiya17/"
+           target="_blank">
+            LinkedIn
+        </a>
+    </p>
+
+    <p>Eravur, Batticaloa, Sri Lanka</p>
+</section>
+
+<footer>
+    © 2026 Fathima Ismiya. All Rights Reserved.
+</footer>
+
+</body>
+</html>
